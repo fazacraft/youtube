@@ -1,0 +1,28 @@
+{
+  "time": "15:15",
+  "timezone": "+05:00",
+  "title_prefix": "piano stairs - ",
+  "defaults": {
+    "description": "",
+    "tags": "",
+    "category": "22",
+    "language": "en",
+    "paid": true,
+    "made_for_kids": false
+  },
+  "slots_note": "Optional: other publish times for date ranges.",
+  "slots": [
+    {
+      "from": "2030-01-08",
+      "to": "2030-01-14",
+      "time": "18:15"
+    }
+  ],
+  "queue": [
+    {
+      "date": "2030-01-01",
+      "file": "fur_elise_stairs.mp4",
+      "name": "Für Elise"
+    }
+  ]
+}
